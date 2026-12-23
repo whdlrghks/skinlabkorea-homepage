@@ -1,6 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.skinlabkorea.com/</loc><lastmod>2026-11-11</lastmod></url>
-  <url><loc>https://www.skinlabkorea.com/company/</loc><lastmod>2026-11-11</lastmod></url>
-  <url><loc>https://www.skinlabkorea.com/brand/</loc><lastmod>2026-11-11</lastmod></url>
+  <url><loc>https://www.skinlabkorea.com/</loc></url>
+  <url><loc>https://www.skinlabkorea.com/en/</loc></url>
+  <url><loc>https://www.skinlabkorea.com/ja/</loc></url>
+  <url><loc>https://www.skinlabkorea.com/zh/</loc></url>
+  <url><loc>https://www.skinlabkorea.com/company/</loc></url>
+  <url><loc>https://www.skinlabkorea.com/en/company/</loc></url>
+  <url><loc>https://www.skinlabkorea.com/ja/company/</loc></url>
+  <url><loc>https://www.skinlabkorea.com/zh/company/</loc></url>
+  <url><loc>https://www.skinlabkorea.com/brand/</loc></url>
+  <url><loc>https://www.skinlabkorea.com/en/brand/</loc></url>
+  <url><loc>https://www.skinlabkorea.com/ja/brand/</loc></url>
+  <url><loc>https://www.skinlabkorea.com/zh/brand/</loc></url>
 </urlset>

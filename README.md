@@ -20,6 +20,16 @@
 - 사진 교체: `site/assets/img/`에 같은 이름의 파일을 덮어쓰면 됩니다. 가로 2000px 이하의 WebP를 권장합니다.
 - 내 컴퓨터에서 미리보기: `cd site && python3 -m http.server 8000` 실행 후 http://localhost:8000 접속.
 
+## 다국어 (한국어 · English · 日本語 · 中文)
+
+- 한국어 페이지(`site/index.html`, `site/company/`, `site/brand/`)가 **원본**입니다.
+- `site/en/`, `site/ja/`, `site/zh/`는 스크립트가 만드는 파일이라 **직접 고치지 않습니다.**
+- 한국어 문구를 고쳤거나 추가했다면:
+  1. `i18n/strings.json`에 해당 문장의 `ko`, `en`, `ja`, `zh` 번역을 추가하거나 수정
+  2. `python3 i18n/build.py` 실행 → 번역이 빠진 문장이 있으면 목록을 보여주고 멈춤
+  3. 문제가 없으면 커밋하고 푸시
+- 중국어는 간체(중국 본토용)입니다.
+
 ## 배포 (GitHub Pages, 무료)
 
 - 저장소: https://github.com/whdlrghks/skinlabkorea-homepage

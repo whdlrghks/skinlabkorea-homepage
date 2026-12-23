@@ -249,3 +249,21 @@ h1, h2, h3, p { margin: 0; }
 @media (max-width: 480px) {
   .gallery { grid-template-columns: 1fr; }
 }
+
+/* 언어 전환 */
+.lang-switch { display: flex; align-items: center; gap: 2px; margin-left: 12px; padding-left: 20px; border-left: 1px solid currentColor; font-size: 13px; }
+.lang-switch a { padding: 4px 6px; opacity: .6; transition: opacity .2s; }
+.lang-switch a::after { display: none; }
+.lang-switch a:hover, .lang-switch a[aria-current] { opacity: 1; }
+.lang-switch a[aria-current] { font-weight: 700; }
+.site-header .lang-switch { border-left-color: rgba(127, 127, 127, .4); }
+
+/* 일본어·중국어: 띄어쓰기가 없어 keep-all 이면 줄이 안 바뀌므로 일반 줄바꿈 사용 */
+:lang(ja), :lang(zh) { word-break: normal; line-break: strict; overflow-wrap: anywhere; }
+:lang(ja) body, body:lang(ja) { font-family: "Pretendard Variable", Pretendard, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", Meiryo, sans-serif; }
+:lang(zh) body, body:lang(zh) { font-family: "Pretendard Variable", Pretendard, "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif; }
+
+@media (max-width: 860px) {
+  .lang-switch { margin: 12px 0 0; padding: 0; border-left: 0; gap: 8px; font-size: 15px; }
+  .lang-switch a { padding: 8px 10px; border: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+}
